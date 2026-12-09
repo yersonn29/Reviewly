@@ -1,0 +1,37 @@
+# Ejercicio de versionamiento remoto
+
+Registro del ejercicio realizado para la evidencia `GA7-220501096-AA1-EV05`.
+
+## Paso 1. Repositorio remoto
+
+El repositorio público del proyecto se vincula al repositorio local con el alias
+`origin`:
+
+```bash
+git remote -v
+```
+
+## Paso 2. Publicación de cambios
+
+```bash
+git add .
+git commit -m "Documenta el ejercicio EV05"
+git push origin main
+```
+
+## Paso 3. Archivo de datos del aprendiz
+
+Se crea el archivo `kotlin.txt` con el nombre y el correo del aprendiz, se agrega
+al área de preparación, se confirma con el mensaje «Añadido datos.» y se publica
+en el repositorio remoto.
+
+```bash
+git add .
+git commit -m "Añadido datos."
+git push origin main
+```
+
+## Paso 4. Verificación
+
+El historial de confirmaciones se comprueba en la plataforma GitHub, en la
+dirección https://github.com/yersonn29/Reviewly/commits/main.
