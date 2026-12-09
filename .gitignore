@@ -1,3 +1,4 @@
-﻿*.log
+﻿bin/
+*.log
 build/
-
+*.class
