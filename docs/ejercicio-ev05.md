@@ -40,3 +40,8 @@ dirección https://github.com/yersonn29/Reviewly/commits/main.
 
 Los tres pasos del ejercicio se ejecutaron sobre el repositorio público del
 proyecto y cada cambio quedó registrado con su autor, su fecha y su mensaje.
+
+## Nota
+
+El ejercicio se realizó sin narración de voz: cada paso se explica en pantalla
+con un título y una descripción breve antes de los comandos.
