@@ -35,3 +35,8 @@ git push origin main
 
 El historial de confirmaciones se comprueba en la plataforma GitHub, en la
 dirección https://github.com/yersonn29/Reviewly/commits/main.
+
+## Resultado
+
+Los tres pasos del ejercicio se ejecutaron sobre el repositorio público del
+proyecto y cada cambio quedó registrado con su autor, su fecha y su mensaje.
