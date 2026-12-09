@@ -45,3 +45,12 @@ proyecto y cada cambio quedó registrado con su autor, su fecha y su mensaje.
 
 El ejercicio se realizó sin narración de voz: cada paso se explica en pantalla
 con un título y una descripción breve antes de los comandos.
+
+## Comandos ejecutados
+
+| Paso | Comando | Resultado |
+|---|---|---|
+| 1 | `git remote -v` | `origin` apunta a https://github.com/yersonn29/Reviewly.git |
+| 2 | `git add .` + `git commit` + `git push origin main` | Rama `main` sincronizada con el remoto |
+| 3 | `git add .` + `git commit -m "Añadido datos."` + `git push` | Archivo `kotlin.txt` publicado |
+| 4 | Historial en GitHub | Confirmaciones visibles con autor, fecha y mensaje |
