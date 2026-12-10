@@ -1,0 +1,12 @@
+# Archivos generados por Maven
+target/
+
+# Configuracion local del IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+
+# Archivos del sistema operativo
+Thumbs.db
+desktop.ini

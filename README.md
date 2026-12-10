@@ -8,6 +8,13 @@ Evidencia: `GA7-220501096-AA2-EV01 — Codificación de módulos del software`.
 Programa: Análisis y desarrollo de software (228118).
 Aprendiz: Yerson Camacho.
 
+## Contenido del repositorio
+
+| Carpeta | Modulo | Evidencia |
+|---|---|---|
+| Raiz (`src/`, `lib/`, `sql/`) | Modulo de usuarios con JDBC sobre MySQL | `GA7-220501096-AA2-EV01` |
+| `api-reviewly/` | API REST con Spring Boot (usuarios, catalogo, resenas y calificaciones) | `GA7-220501096-AA3-EV01` |
+
 ## Tecnologías
 
 | Elemento | Versión |
