@@ -1,6 +1,7 @@
 ﻿Aprendiz: Yerson Camacho
-Ficha: 3336197
+Correo:   yersoncamacho6@gmail.com
+Ficha:    3336197
 Programa: analisis y desarrollo de software
-Fecha: 09/12/2026
-Rama: main
+Fecha:    09/12/2026
+Rama:     main
 Evidencia: GA7-220501096-AA1-EV05
