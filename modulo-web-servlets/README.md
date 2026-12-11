@@ -73,7 +73,7 @@ modulo-web-servlets/
 ├── compilar.ps1                   Compila y empaqueta
 ├── ejecutar.ps1                   Inicia el servidor en el puerto 8080
 ├── enlace_repositorio.txt         URL del repositorio
-├── PRUEBAS.md                     Resultados de las pruebas ejecutadas
+├── PRUEBAS.docx                   Informe de pruebas con las capturas reales
 ├── sql/usuario.sql                Script de la tabla usuario
 └── src/main/
     ├── java/com/reviewly/web/
@@ -164,9 +164,9 @@ cambiar sin recompilar con las variables de entorno `BD_URL`, `BD_USUARIO` y
 
 ## 10. Pruebas
 
-Se ejecutaron 22 pruebas contra la base de datos real: registro, consulta,
+Se ejecutaron 23 pruebas contra la base de datos real: registro, consulta,
 edicion, eliminacion, inicio de sesion y validaciones de cada campo. El detalle
-esta en `PRUEBAS.md`.
+y las capturas estan en `PRUEBAS.docx`.
 
 ## 11. Alcance y limitaciones
 
