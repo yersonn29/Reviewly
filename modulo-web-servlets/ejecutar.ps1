@@ -1,4 +1,4 @@
-# Inicia el modulo web de Reviewly en http://localhost:8081
+# Inicia el modulo web de Reviewly en http://localhost:8080
 # Uso: .\ejecutar.ps1
 # Opcional: .\ejecutar.ps1 -Puerto 9090
 # Antes debe existir la base de datos reviewly y la tabla usuario (sql\usuario.sql).
@@ -28,6 +28,9 @@ Write-Host "Iniciando el modulo web en http://localhost:$Puerto"
 Write-Host "Rutas: /usuarios, /usuarios/nuevo, /autenticacion"
 Write-Host "Para detener el servidor presione Ctrl+C."
 Write-Host ""
+
+# Los mensajes del servidor van a la consola; un aviso no debe cerrar el script.
+$ErrorActionPreference = "Continue"
 
 & "$env:JAVA_HOME\bin\java.exe" `
     "-Dpuerto=$Puerto" `

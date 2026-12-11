@@ -12,9 +12,16 @@ if (-not $env:JAVA_HOME) {
     }
 }
 
-& "$PSScriptRoot\mvnw.cmd" -B clean package -DskipTests
-if ($LASTEXITCODE -ne 0) {
-    throw "La compilacion fallo."
+Write-Host "Compilando el proyecto..."
+
+# Se invoca cmd.exe para que los avisos que Maven escribe en la salida de error
+# no se interpreten como fallos del script: lo que importa es el codigo de salida.
+$proceso = Start-Process -FilePath "cmd.exe" `
+    -ArgumentList "/c", "mvnw.cmd", "-B", "clean", "package", "-DskipTests" `
+    -WorkingDirectory $PSScriptRoot -NoNewWindow -Wait -PassThru
+
+if ($proceso.ExitCode -ne 0) {
+    throw "La compilacion fallo con el codigo $($proceso.ExitCode)."
 }
 
 $jar = Get-ChildItem "$PSScriptRoot\target\modulo-web-servlets*.jar" |
