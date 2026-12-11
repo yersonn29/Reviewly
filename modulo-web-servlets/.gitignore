@@ -1,0 +1,15 @@
+# Archivos generados por la compilacion y por el contenedor embebido
+target/
+*.class
+*.jar
+
+# Archivos de configuracion local que no deben publicarse
+config.local.properties
+*.env
+
+# Carpetas del sistema operativo y del editor
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+.vscode/

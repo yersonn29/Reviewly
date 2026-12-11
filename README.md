@@ -13,6 +13,7 @@ Aprendiz: Yerson Camacho.
 | Carpeta | Modulo | Evidencia |
 |---|---|---|
 | Raiz (`src/`, `lib/`, `sql/`) | Modulo de usuarios con JDBC sobre MySQL | `GA7-220501096-AA2-EV01` |
+| `modulo-web-servlets/` | Modulo web de usuarios con servlets, JSP y JDBC | `GA7-220501096-AA2-EV02` |
 | `api-reviewly/` | API REST con Spring Boot (usuarios, catalogo, resenas y calificaciones) | `GA7-220501096-AA3-EV01` |
 
 ## Tecnologías
